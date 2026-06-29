@@ -1,0 +1,7 @@
+.vim/
+*.swp
+*.swo
+*.un~
+vibecoding.vim-data/
+.vibecoding/
+.vibecoding-test/
